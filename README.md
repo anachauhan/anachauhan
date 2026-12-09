@@ -1,6 +1,14 @@
 <!--   GitHub Profile README   Repository: https://github.com/anachauhan/anachauhan -->
 
-<p align="center">   <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded\&height=210\&color=0\:FAD3A8,50\:FC9DB2,100\:FFF0F3\&text=ANANYA%20CHAUHAN\&fontColor=590D22\&fontSize=48\&fontAlignY=42\&desc=Computer%20Science%20Undergraduate%20%7C%20Aspiring%20Software%20Engineer\&descAlignY=65\&descColor=800F2F\&animation=fadeIn" /> </p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=220&color=0:FAD3A8,50:FC9DB2,100:FFF0F3&text=ANANYA%20CHAUHAN&font=Playfair%20Display&fontColor=590D22&fontSize=58&fontAlignY=40&desc=Turning%20ideas%20into%20code%2C%20challenges%20into%20solutions.&descAlignY=65&descSize=17&descColor=800F2F&animation=fadeIn" />
+</p>
+
+<p align="center">
+  <em>Curious mind. Thoughtful code. Continuous growth.</em>
+</p>
+
 
 <p align="center">   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=C9184A\&center=true\&vCenter=true\&width=650\&lines=Building+practical+software+solutions;Exploring+AI%2FML+and+Backend+Development;Learning+by+building+and+solving+problems" alt="Typing introduction" /> </p>
 
@@ -21,8 +29,9 @@ Hey! I'm **Ananya Chauhan**, a Computer Science undergraduate interested in soft
 
 ## ✦ Technologies & Tools
 
-<p align="center">   <img src="[https://skillicons.dev/icons?i=cpp,python,js,html,css,react,nodejs,express,mongodb,mysql,flask,git,github,vscode&perline=7](https://skillicons.dev/icons?i=cpp,python,js,html,css,react,nodejs,express,mongodb,mysql,flask,git,github,vscode\&perline=7)" alt="Technologies and tools" /> </p>
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,react,nodejs,express,mongodb,mysql,flask,git,github,vscode&perline=7" alt="Technologies and tools" />
+</p>
 ---
 
 ## ♡ Featured Projects
@@ -96,21 +105,29 @@ A resume analysis application designed to help users understand their resume qua
 
 `Python` `Streamlit` `PyMuPDF` `NLP` `Scikit-learn`
 
-<p><a href="https://resumeriser-4fyrjgmngtfyd6wlixpgxp.streamlit.app/"></a>Live Application</p>
-
+<p>
+  <a href="https://resumeriser-4fyrjgmngtfyd6wlixpgxp.streamlit.app/">Live Application →</a>
+</p>
 </td>
 </tr>
 </table>
 
 ---
 
+
+
 ## ⌘ GitHub Statistics
 
-<p align="center">   <img height="165" src="https://github-readme-stats.vercel.app/api?username=anachauhan\&show_icons=true\&hide_border=true\&bg_color=FFF0F3\&title_color=590D22\&text_color=800F2F\&icon_color=DA344D\&ring_color=E95642" alt="GitHub statistics" />   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anachauhan\&layout=compact\&hide_border=true\&bg_color=FFF0F3\&title_color=590D22\&text_color=800F2F" alt="Most used languages" /> </p>
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=anachauhan&show_icons=true&hide_border=true&bg_color=FFF0F3&title_color=590D22&text_color=800F2F&icon_color=DA344D&ring_color=E95642" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=anachauhan&layout=compact&hide_border=true&bg_color=FFF0F3&title_color=590D22&text_color=800F2F" alt="Most used languages" />
+</p>
 
-<p align="center">   <img src="https://streak-stats.demolab.com?user=anachauhan\&hide_border=true\&background=FFF0F3\&ring=DA344D\&fire=E95642\&currStreakLabel=800F2F\&sideLabels=800F2F\&currStreakNum=590D22\&sideNums=590D22\&dates=A4133C" alt="GitHub contribution streak" /> </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=anachauhan&hide_border=true&background=FFF0F3&ring=DA344D&fire=E95642&currStreakLabel=800F2F&sideLabels=800F2F&currStreakNum=590D22&sideNums=590D22&dates=A4133C" alt="GitHub contribution streak" />
+</p>
 
-<p align="center">   <img src="https://github-readme-activity-graph.vercel.app/graph?username=anachauhan\&bg_color=FFF0F3\&color=800F2F\&line=DA344D\&point=590D22\&area=true\&hide_border=true" alt="GitHub contribution activity graph" /> </p>
+---
 
 ---
 
@@ -118,6 +135,16 @@ A resume analysis application designed to help users understand their resume qua
 
 I'm always open to connecting with fellow developers, learning from others, and exploring opportunities to build meaningful projects.
 
-<p align="center">   <a href="https://www.linkedin.com/in/ananya-chauhan-982a6932b/">     <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-C9184A?style=for-the-badge&logo=linkedin&logoColor=white" />   </a>   <a href="https://github.com/anachauhan">     <img src="https://img.shields.io/badge/GitHub-Follow-590D22?style=for-the-badge\&logo=github\&logoColor=white" />   </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ananya-chauhan-982a6932b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-C9184A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/anachauhan">
+    <img src="https://img.shields.io/badge/GitHub-Follow-590D22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-<p align="center">   <em>Learning continuously. Building thoughtfully. Improving every day.</em> </p>
+<p align="center">
+  <em>Learning continuously. Building thoughtfully. Improving every day.</em>
+</p>
+
