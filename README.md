@@ -1,4 +1,4 @@
-<!--   GitHub Profile README   Repository: [https://github.com/anachauhan/anachauhan](https://github.com/anachauhan/anachauhan) -->
+<!--   GitHub Profile README   Repository: https://github.com/anachauhan/anachauhan -->
 
 <p align="center">   <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded\&height=210\&color=0\:FAD3A8,50\:FC9DB2,100\:FFF0F3\&text=ANANYA%20CHAUHAN\&fontColor=590D22\&fontSize=48\&fontAlignY=42\&desc=Computer%20Science%20Undergraduate%20%7C%20Aspiring%20Software%20Engineer\&descAlignY=65\&descColor=800F2F\&animation=fadeIn" /> </p>
 
