@@ -48,7 +48,7 @@ A full-stack web application where users can discover destinations, explore stay
 
 `Node.js` `Express.js` `MongoDB` `Mongoose` `EJS` `Bootstrap` `Passport.js` `Cloudinary` `Mapbox`
 
-<p> <a href="https://github.com/anachauhan/WonderNest">View Source Code →\</a> </p> <p> <a href="https://wondernest-4w5r.onrender.com">Live Application →</a> </p>
+<p> <a href="https://github.com/anachauhan/WonderNest">View Source Code →\</a> </p> <p> <a href="https://wondernest-4w5r.onrender.com">Live Application </a> </p>
 
 </td> <td width="50%" valign="top">
 
@@ -70,7 +70,7 @@ A web application that transforms a topic into structured blog articles, LinkedI
 
 `Python` `Flask` `OpenRouter` `HTML` `CSS` `JavaScript`
 
-<p> <a href="https://github.com/anachauhan/AI_Content_Generator">View Source Code →</a> </p> <p> <a href="https://aicontentgen-five.vercel.app/">Live Application →</a> </p>
+<p> <a href="https://github.com/anachauhan/AI_Content_Generator">View Source Code →</a> </p> <p> <a href="https://aicontentgen-five.vercel.app/">Live Application </a> </p>
 
 </td>
 </tr>
@@ -96,7 +96,7 @@ A resume analysis application designed to help users understand their resume qua
 
 `Python` `Streamlit` `PyMuPDF` `NLP` `Scikit-learn`
 
-<p><em>Repository and demo links can be added here once their public URLs are available.</em></p>
+<p><a href="https://resumeriser-4fyrjgmngtfyd6wlixpgxp.streamlit.app/"></a>Live Application</p>
 
 </td>
 </tr>
